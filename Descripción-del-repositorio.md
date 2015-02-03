@@ -1,4 +1,4 @@
-Welcome to the DDSI-practices wiki!
+¡Bienvenido al wiki DDSI-practices!
 
 En este repositorio se encuentra un pequeño prototipo del proyecto desarrollado para la asignatura Diseño y Desarrollo de Sistemas de Información del 3er curso correspondiente al plan de estudios, grado en Ingeniería Informática impartido en la Escuela Técnica Superior de Ingenierías Informática y Telecomunicación (ETSIIT) perteneciente a la Universidad de Granada (UGR).
 
@@ -16,7 +16,6 @@ Departamento de Atención al Cliente:
 
 Para la implementación de este pequeño prototipo, hemos usado los lenguajes de programación:
 -HTML
+-Javascript
 -PHP
 -MySQL
--Javascript
-
