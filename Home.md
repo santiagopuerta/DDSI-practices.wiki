@@ -12,6 +12,6 @@ Departamento de Compras y Ventas: inserción de un nuevo pedido por parte de un 
 
 Departamento Gestión de Productos:
 
-Departamento de Atención al Cliente: Alta, baja y modificación de clientes. Registro de incidencias con algún producto y preparación de ofertas personalizadas. 
+Departamento de Atención al Cliente: Registro de una incidencia con algún producto y consulta de las incidencias
 
 Para la implementación de este pequeño prototipo, hemos usado los lenguajes de programación: -HTML -Javascript -PHP -MySQL
